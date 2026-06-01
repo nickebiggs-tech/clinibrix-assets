@@ -1,0 +1,8 @@
+_sensitive/
+*.secret
+*secret*
+*.key
+*.pem
+*.env
+.env*
+*credential*
